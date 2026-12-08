@@ -1,0 +1,5 @@
+# Block direct browser access to the SQL file
+<Files "campus_events.sql">
+    Require all denied
+</Files>
+Options -Indexes

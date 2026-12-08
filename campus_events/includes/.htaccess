@@ -1,0 +1,2 @@
+# Block direct browser access to files that are only included by other pages
+Require all denied
